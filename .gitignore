@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+.claude/
+old/
+dist/
+*.env
+.env*
